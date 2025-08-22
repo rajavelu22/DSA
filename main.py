@@ -13,9 +13,6 @@ def OptimalSolution(Input):
 # Input = list(map(int, input().split()))
 # print(OptimalSolution(Input))
 
-
-
-
 ################################################################################
 
 def SecondLargestNumber(numbers):
@@ -27,5 +24,18 @@ def SecondLargestNumber(numbers):
         elif number > second and number != first:
             second = number
     return second
+# Input = list(map(int, input().split()))
+# print(SecondLargestNumber(Input))
+
+################################################################################
+
+def CheckIfSorted(Input):
+    for i in range(len(Input)-2):
+        if Input[i] > Input[i+1]:
+            return False
+    return True
+    
 Input = list(map(int, input().split()))
-print(SecondLargestNumber(Input))
+print(CheckIfSorted(Input))
+
+################################################################################
