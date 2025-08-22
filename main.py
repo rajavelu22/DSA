@@ -10,5 +10,22 @@ def OptimalSolution(Input):
         if number > largest:
             largest = number
     return largest
+# Input = list(map(int, input().split()))
+# print(OptimalSolution(Input))
+
+
+
+
+################################################################################
+
+def SecondLargestNumber(numbers):
+    first = second = float('-inf')
+    for number in numbers:
+        if number > first:
+            second = first
+            first = number
+        elif number > second and number != first:
+            second = number
+    return second
 Input = list(map(int, input().split()))
-print(OptimalSolution(Input))
+print(SecondLargestNumber(Input))
