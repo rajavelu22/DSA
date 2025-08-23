@@ -35,7 +35,33 @@ def CheckIfSorted(Input):
             return False
     return True
     
-Input = list(map(int, input().split()))
-print(CheckIfSorted(Input))
+# Input = list(map(int, input().split()))
+# print(CheckIfSorted(Input))
+
+################################################################################
+
+def RemoveDuplicates(Input):
+    Set = set(Input)
+    return list(Set)
+# Input = list(map(int, input().split()))
+# print(RemoveDuplicates(Input))
+
+################################################################################
+
+def LeftRotateArrayByOne(Input):
+    first = Input[0]
+    for i in range(len(Input)-1):
+        Input[i] = Input[i+1]
+    Input[-1] = first
+    return Input
+
+print(LeftRotateArrayByOne([1,2,3,4,5]))
+
+################################################################################
+
+def LeftRotateArrayByN(Input,n):
+    return Input[n:] + Input[:n]
+
+print(LeftRotateArrayByN([1,2,3,4,5,6,7],3))
 
 ################################################################################
